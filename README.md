@@ -20,31 +20,13 @@ This repository lets you:
 > [!IMPORTANT]
 > Research use only. This is not a medical device.
 
-## Results
-
-The released model on a held-out test set of 170 scans (57 poor), with 95%
-bootstrap confidence intervals:
-
-| Metric | Value |
-|---|---|
-| Balanced accuracy | **0.802** [0.738, 0.864] |
-| MCC | **0.576** [0.454, 0.701] |
-| AUROC | **0.853** [0.793, 0.908] |
-| Sensitivity (poor) | 0.825 |
-| Specificity | 0.779 |
-
-The model does not separate poor from not-poor **Topcon Triton** scans (it
-predicts every Triton test scan as poor). See the
-[model card](https://huggingface.co/ZeinMoe/aroma2-octa-quality) for per-cohort
-results and limitations.
-
 ## Installation
 
 Linux, Python 3.10. A CUDA GPU is needed for training; prediction also runs on CPU.
 
 ```bash
-git clone [ADD GITHUB LINK]
-cd <repository folder>
+git clone https://github.com/mhmd-zein/OCTA-Artefact-Classification
+cd OCTA-Artefact-Classification
 python3.10 -m venv venv
 . venv/bin/activate
 pip install -r requirements.txt
