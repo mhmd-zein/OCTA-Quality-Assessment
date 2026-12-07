@@ -25,8 +25,8 @@ This repository lets you:
 Linux, Python 3.10. A CUDA GPU is needed for training; prediction also runs on CPU.
 
 ```bash
-git clone https://github.com/mhmd-zein/OCTA-Artefact-Classification
-cd OCTA-Artefact-Classification
+git clone https://github.com/mhmd-zein/OCTA-Quality-Assessment
+cd OCTA-Quality-Assessment
 python3.10 -m venv venv
 . venv/bin/activate
 pip install -r requirements.txt
