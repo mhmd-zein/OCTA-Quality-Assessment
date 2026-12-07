@@ -137,26 +137,6 @@ Training recipe:
 Main options: `--k_folds`, `--fusion`, `--epochs`, `--patience`,
 `--batch_size`, `--seed`, `--strat_col`. See `python train.py -h`.
 
-## About the released model
-
-**Data.** AROMA 2 consists of 5 cohorts from 4 centers in France and 4 OCTA devices:
-
-| Cohort | Device |
-|---|---|
-| AROMA (Dijon) | Zeiss PLEX Elite 9000 |
-| EYE-MI (Dijon) | Zeiss Cirrus 5000 |
-| Croix-Rousse (Lyon) | Zeiss PLEX Elite 9000 |
-| Tours | Topcon Triton |
-| Honoré-Cave | Heidelberg Spectralis |
-
-The images and labels are not distributed (patient data).
-
-**Labels.**
-- **Local grading:** each center graded its scans as Good, Sufficient or Poor, binarised as Poor vs not poor.
-- **Central regrading:** the 134 Croix-Rousse and Honoré-Cave scans were regraded by two central graders.
-  - Where the two graders agreed (103 scans), their label replaced the local one.
-  - Where they disagreed (31 scans), a first model trained without those scans pseudo-labelled them. A scan was kept only if the ensemble confidence was at least 0.75 (27 scans). Disagreement scans in the test set were excluded.
-- **Final split:** 988 scans for 5-fold cross-validation, and a fixed held-out test set of 170 scans.
 
 ## License
 
@@ -166,8 +146,22 @@ The images and labels are not distributed (patient data).
 
 ## Citation
 
-If you use this code or model, please cite the AROMA 2 paper [ADD CITATION WHEN AVAILABLE]
-and MIRAGE ([CITATION.bib](CITATION.bib)):
+If you use this code or model, please cite our paper:
+
+```bibtex
+@inproceedings{elzein2027spie,
+  author    = {El Zein, Mohamad and M{\'e}riaudeau, Fabrice and Arnould, Louis},
+  title     = {Automated quality assessment in swept-source {OCTA}: improving predictive accuracy via foundation model},
+  booktitle = {Medical Imaging 2027: Computer-Aided Diagnosis conference},
+  series    = {Proceedings of SPIE},
+  volume    = {14519},
+  pages     = {1451970},
+  year      = {2027},
+  note      = {Accepted, in press}
+}
+```
+
+and MIRAGE :
 
 ```bibtex
 @Article{morano2025mirage,
