@@ -1,0 +1,50 @@
+# Whitelist: git ignores everything except the files listed below.
+# Data, labels, logs, outputs, weights and local experiment scripts are never
+# committed (scan IDs can contain patient data).
+/*
+
+# Documentation, licence, environment
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CITATION.bib
+!/requirements.txt
+
+# Prediction and fine-tuning
+!/predict.py
+!/train.py
+
+# MIRAGE model code used by predict.py / train.py
+!/mirage_wrapper.py
+!/fm_cls_config.py
+!/mirage/
+/mirage/*
+!/mirage/model.py
+!/mirage/input_adapters.py
+!/mirage/output_adapters.py
+!/mirage/output_adapter_utils.py
+!/mirage/utils.py
+!/mutils/
+/mutils/*
+!/mutils/classification.py
+!/mutils/factory.py
+!/mutils/lr_utils.py
+!/mutils/misc.py
+!/mutils/transforms.py
+!/mutils/vit.py
+
+# Data folder: layout and template only
+!/dataset/
+/dataset/*
+!/dataset/README.md
+!/dataset/labels_template.csv
+!/dataset/images/
+/dataset/images/*
+!/dataset/images/.gitkeep
+
+# Never, even inside whitelisted folders
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.log

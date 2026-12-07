@@ -1,0 +1,20 @@
+# Environment for predict.py and train.py. Tested with Python 3.10.
+#
+#   pip install -r requirements.txt
+#
+# PyTorch: these are the versions the model was trained and validated with
+# (CUDA 11.8 build). For another CUDA version or the CPU build, install
+# torch==2.5.1 and torchvision==0.20.1 from https://pytorch.org first, then
+# run the command above; results do not depend on the CUDA build.
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.5.1+cu118
+torchvision==0.20.1+cu118
+
+timm==0.4.12
+einops==0.8.0
+numpy==1.26.3
+pandas==2.2.3
+pillow==10.2.0
+scikit-learn==1.6.1
+scikit-image==0.24.0
+scipy==1.14.1

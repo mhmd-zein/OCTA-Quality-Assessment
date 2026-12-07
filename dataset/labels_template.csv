@@ -1,0 +1,4 @@
+scan_id,label,center,device
+P001_OD_3x3,Good,CenterA,PLEX Elite 9000
+P001_OS_6x6,Poor,CenterA,PLEX Elite 9000
+P002_OD_3x3,Sufficient,CenterA,Cirrus 5000
